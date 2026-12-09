@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: cont-1
-          image: shaikmustafa/k8sfirst:appimage
+          image: ruthikrampalli/k8sapp1:app_image
           ports:
             - containerPort: 8080
 
