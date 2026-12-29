@@ -25,10 +25,10 @@ kind: Service
 metadata:
    name: appsvc
 spec:
-  clusterIP: None
+  type: LoadBalancer
   selector:
      app: swiggy
   ports:
-    - port: 3306
-      targetPort: 3306
+    - port: 8080
+      targetPort: 8080
            
