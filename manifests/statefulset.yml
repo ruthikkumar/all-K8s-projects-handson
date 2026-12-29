@@ -1,0 +1,20 @@
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: mydb
+spec:
+  replicas: 1
+  selector:
+     matchLabels:
+         app: db
+  template:
+     metadata:
+        labels:
+           app: db
+     spec:
+       containers:
+          - name: dbcont1
+            image: ruthikrampalli/k8sjavaproject1:dbimage
+            ports:
+              - containerPort: 3306
