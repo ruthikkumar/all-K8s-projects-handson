@@ -18,4 +18,17 @@ spec:
             image: ruthikrampalli/k8sjavaproject1:appimage
             ports:
               - containerPort: 8080
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+   name: appsvc
+spec:
+  clusterIP: None
+  selector:
+     app: swiggy
+  ports:
+    - port: 3306
+      targetPort: 3306
            
