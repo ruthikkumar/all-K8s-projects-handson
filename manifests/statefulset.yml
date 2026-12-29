@@ -29,6 +29,8 @@ metadata:
   name: dbsvc
 spec:
   clusterIP: None
+  selector: 
+     app: db
   ports:
     - port: 3306
       targetPort: 3306
